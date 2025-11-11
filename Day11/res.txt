@@ -1,0 +1,32 @@
+line2  import java.io.FileReader;
+line3  import java.io.FileWriter;
+line4  import java.io.IOException;
+line5  
+line6  public class Selfanalyzer{
+line7      public static void main(String[] args) throws IOException {
+line8          FileReader fr=new FileReader("C:/Users/Hp/OneDrive/Desktop/jaideep/Ch.Jaideep/Day11/Selfanalyzer.java");
+line9          FileWriter fw=new FileWriter("C:/Users/Hp/OneDrive/Desktop/jaideep/Ch.Jaideep/Day11/result.txt");
+line10          int lc=0;
+line11          int wc=0;            
+line12          int cc=0;
+line13          int x;
+line14  
+line15          while((x=fr.read())!=-1){
+line16              cc++;
+line17  
+line18              if(x == ' ' || x == '\n' || x == '\t'){
+line19                  wc++;
+line20              }
+line21              if(x=='\n'){
+line22                  lc++;
+line23              }
+line24              
+line25  
+line26          }
+line27          fr.close();
+line28          fw.write("Character count: " + cc + "\n");
+line29          fw.write("Word count: " + (wc + 1) + "\n");
+line30          fw.write("Line count: " + (lc+ 1 ) + "\n");
+line31          fw.close();
+line32      }   
+line33  }    

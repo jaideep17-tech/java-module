@@ -1,0 +1,3 @@
+Character count: 942
+Word count: 321
+Line count: 32
